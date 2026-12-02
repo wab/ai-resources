@@ -34,6 +34,7 @@ A curated list of Artificial Intelligence Top Resources
 *   **[There's An AI For That (TAAFT)](https://theresanaiforthat.com/)** - A large directory of AI tools for various tasks.
 *   **[Futurepedia](https://www.futurepedia.io/)** - Another comprehensive directory of AI tools.
 *   **[Product Hunt (AI Section)](https://www.producthunt.com/topics/artificial-intelligence)** - Discover new AI products and tools.
+*   **[BotsTest](https://botstest.com/)** - A robotics and embodied AI directory for discovering robot hardware, software, models, datasets, and benchmarks.
 
 
 ## AI Productivity Tools:
